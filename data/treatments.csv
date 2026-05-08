@@ -1,0 +1,16 @@
+id,name,specialty,avg_cost_estimate,duration_days
+1,Heart Bypass Surgery,Cardiology,1200000,10
+2,Knee Replacement,Orthopedics,850000,5
+3,Angioplasty,Cardiology,450000,2
+4,C-Section Delivery,Maternity,150000,3
+5,Normal Delivery,Maternity,60000,2
+6,Kidney Stones Removal,General Surgery,180000,1
+7,Cataract Surgery,Opthalmology,45000,1
+8,Chemotherapy (Per Cycle),Oncology,120000,1
+9,MRI Scan,General Medicine,18000,1
+10,Physiotherapy (Per Session),Rehabilitation,3500,1
+11,Appendix Removal,General Surgery,110000,2
+12,Gallbladder Removal,General Surgery,140000,2
+13,Spinal Surgery,Neurology,950000,7
+14,Hepatitis C Treatment,General Medicine,85000,90
+15,Bone Marrow Transplant,Transplantation,4500000,30

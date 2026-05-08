@@ -1,0 +1,8 @@
+id,name,provider,interest_rate,max_tenure_months,min_credit_score
+1,Meezan Shariah Finance,Meezan Bank,0.08,36,650
+2,HBL Sehat Plan,HBL,0.12,48,600
+3,Bank Alfalah Care,Bank Alfalah,0.14,24,620
+4,UBL Medical Loan,UBL,0.11,36,630
+5,JS Health Loan,JS Bank,0.13,60,580
+6,MCB Sehat Sahulat,MCB Bank,0.10,36,640
+7,CareCredit Pakistan,CareCredit PK,0.15,12,680

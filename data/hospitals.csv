@@ -1,0 +1,21 @@
+id,name,city,state,specialty,rating,contact_info
+1,Aga Khan University Hospital,Karachi,Sindh,General Medicine,4.9,021-111-911-911
+2,Shaukat Khanum Memorial,Lahore,Punjab,Oncology,4.8,042-111-155-555
+3,Indus Hospital,Karachi,Sindh,General Surgery,4.7,021-35112709
+4,Doctors Hospital,Lahore,Punjab,Cardiology,4.6,042-111-223-344
+5,Shifa International Hospital,Islamabad,ICT,Neurology,4.7,051-8463000
+6,Liaquat National Hospital,Karachi,Sindh,Orthopedics,4.5,021-111-456-456
+7,PIMS (Pakistan Institute of Med Sci),Islamabad,ICT,Emergency,4.4,051-9261170
+8,South City Hospital,Karachi,Sindh,Maternity,4.6,021-35862301
+9,National Hospital & Medical Centre,Lahore,Punjab,Gastroenterology,4.5,042-111-171-171
+10,Ziauddin Hospital,Karachi,Sindh,Neurology,4.4,021-35862937
+11,Quaid-e-Azam International,Islamabad,ICT,Cardiology,4.6,051-8449100
+12,Bahria International Hospital,Lahore,Punjab,Transplantation,4.7,042-111-296-297
+13,Tabba Heart Institute,Karachi,Sindh,Cardiology,4.8,021-111-844-844
+14,CMRC Pakistan,Lahore,Punjab,Rehabilitation,4.5,042-35711111
+15,Kulsum International Hospital,Islamabad,ICT,General Medicine,4.5,051-8446666
+16,National Institute of CVS (NICVD),Karachi,Sindh,Cardiology,4.7,021-99201271
+17,Punjab Institute of Cardiology,Lahore,Punjab,Cardiology,4.6,042-99203051
+18,Maroof International Hospital,Islamabad,ICT,Pediatrics,4.6,051-111-644-911
+19,Omi Hospital,Karachi,Sindh,General Surgery,4.3,021-32258075
+20,Hameed Latif Hospital,Lahore,Punjab,Maternity,4.5,042-111-000-454
